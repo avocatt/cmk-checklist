@@ -1,0 +1,8 @@
+# Changes to agent configuration, checks and CI need an owner's review.
+/.github/          @avocatt
+/.claude/          @avocatt
+/scripts/check.sh  @avocatt
+/REVIEW.md         @avocatt
+/package.json      @avocatt
+/app.json          @avocatt
+/eas.json          @avocatt
